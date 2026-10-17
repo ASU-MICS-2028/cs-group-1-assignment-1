@@ -1,6 +1,14 @@
 # ICS570 Lab 2: Secure Student Records Portal — Evidence & Security Analysis Report
 
-**Group:** _(add group member names and student IDs)_  
+**Group 1 members:**
+
+| Student ID | Name |
+|---|---|
+| [student ID removed] | Elise Oyilonye Kennedy-Angbo |
+| [student ID removed] | Joseph Delali Kodzo Etse |
+| [student ID removed] | Liza Ekua Ndede Aikins |
+| [student ID removed] | Eugene Emmanuel Sewor |
+
 **Course:** ICS570: Cybersecurity Essentials (Module 3: Identity and Access Control)  
 **Application Origin / RP ID:** `http://localhost:3000` (`rpId: "localhost"`)  
 **Stack:** Node.js, Express, `express-session`, `@simplewebauthn/server`, native browser WebAuthn API (static HTML/CSS/ES-module UI)

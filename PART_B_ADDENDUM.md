@@ -1,6 +1,14 @@
 # ICS570 Lab 2 — Part B Addendum: AES-GCM Protection of a Student-Data Export
 
-**Group:** _(add group member names and student IDs)_  
+**Group 1 members:**
+
+| Student ID | Name |
+|---|---|
+| [student ID removed] | Elise Oyilonye Kennedy-Angbo |
+| [student ID removed] | Joseph Delali Kodzo Etse |
+| [student ID removed] | Liza Ekua Ndede Aikins |
+| [student ID removed] | Eugene Emmanuel Sewor |
+
 Run with `npm run demo:crypto` (`scripts/part-b-crypto-demo.js`, log in `evidence/part-b-crypto-log.json`). The script uses Node's built-in `crypto` AES-256-GCM; no AES is implemented by hand.
 
 ```text
